@@ -1,0 +1,1080 @@
+{
+  "eval_scenes": {
+    "scene-0061": "Parked truck, construction, intersection, ",
+    "scene-0103": "Many peds right, wait for turning car, lon",
+    "scene-0655": "Parking lot, parked cars, jaywalker, bendy",
+    "scene-1077": "Night, big street, bus stop, high speed, c"
+  },
+  "proposed_4m": {
+    "frames": 161,
+    "total_gt": 1783,
+    "tp": 586,
+    "fp": 449,
+    "fn": 1197,
+    "idsw": 53,
+    "frag": 53,
+    "precision": 0.5662,
+    "recall": 0.3287,
+    "f1": 0.4159,
+    "mota": 0.0471,
+    "motp_m": 1.284,
+    "median_pos_err_m": 0.931,
+    "mean_vel_err_mps": 1.458,
+    "by_source": {
+      "fused": {
+        "count": 478,
+        "mean_pos_err_m": 1.158,
+        "median_pos_err_m": 0.833,
+        "mean_vel_err_mps": 1.357
+      },
+      "camera_only": {
+        "count": 40,
+        "mean_pos_err_m": 1.856,
+        "median_pos_err_m": 1.768,
+        "mean_vel_err_mps": 2.296
+      },
+      "coast": {
+        "count": 68,
+        "mean_pos_err_m": 1.834,
+        "median_pos_err_m": 1.583,
+        "mean_vel_err_mps": 1.676
+      }
+    },
+    "by_range": {
+      "0-15m": {
+        "gt": 91,
+        "tp": 60,
+        "recall": 0.659,
+        "motp_m": 1.068
+      },
+      "15-30m": {
+        "gt": 548,
+        "tp": 248,
+        "recall": 0.453,
+        "motp_m": 1.114
+      },
+      "30-45m": {
+        "gt": 578,
+        "tp": 171,
+        "recall": 0.296,
+        "motp_m": 1.499
+      },
+      "45-65m": {
+        "gt": 566,
+        "tp": 107,
+        "recall": 0.189,
+        "motp_m": 1.458
+      }
+    },
+    "by_class": {
+      "bicycle": {
+        "gt": 52,
+        "tp": 5,
+        "recall": 0.096,
+        "motp_m": 1.192
+      },
+      "bus": {
+        "gt": 33,
+        "tp": 15,
+        "recall": 0.455,
+        "motp_m": 0.558
+      },
+      "car": {
+        "gt": 1024,
+        "tp": 438,
+        "recall": 0.428,
+        "motp_m": 1.206
+      },
+      "motorcycle": {
+        "gt": 25,
+        "tp": 7,
+        "recall": 0.28,
+        "motp_m": 0.981
+      },
+      "pedestrian": {
+        "gt": 478,
+        "tp": 60,
+        "recall": 0.126,
+        "motp_m": 1.528
+      },
+      "truck": {
+        "gt": 171,
+        "tp": 61,
+        "recall": 0.357,
+        "motp_m": 1.827
+      }
+    }
+  },
+  "proposed_2m": {
+    "frames": 161,
+    "total_gt": 1783,
+    "tp": 453,
+    "fp": 582,
+    "fn": 1330,
+    "idsw": 30,
+    "frag": 40,
+    "precision": 0.4377,
+    "recall": 0.2541,
+    "f1": 0.3215,
+    "mota": -0.0892,
+    "motp_m": 0.812,
+    "median_pos_err_m": 0.701,
+    "mean_vel_err_mps": 1.149,
+    "by_source": {
+      "fused": {
+        "count": 392,
+        "mean_pos_err_m": 0.793,
+        "median_pos_err_m": 0.68,
+        "mean_vel_err_mps": 1.114
+      },
+      "coast": {
+        "count": 38,
+        "mean_pos_err_m": 0.93,
+        "median_pos_err_m": 0.804,
+        "mean_vel_err_mps": 0.846
+      },
+      "camera_only": {
+        "count": 23,
+        "mean_pos_err_m": 0.933,
+        "median_pos_err_m": 0.821,
+        "mean_vel_err_mps": 2.24
+      }
+    },
+    "by_range": {
+      "0-15m": {
+        "gt": 91,
+        "tp": 54,
+        "recall": 0.593,
+        "motp_m": 0.848
+      },
+      "15-30m": {
+        "gt": 548,
+        "tp": 200,
+        "recall": 0.365,
+        "motp_m": 0.671
+      },
+      "30-45m": {
+        "gt": 578,
+        "tp": 120,
+        "recall": 0.208,
+        "motp_m": 0.959
+      },
+      "45-65m": {
+        "gt": 566,
+        "tp": 79,
+        "recall": 0.14,
+        "motp_m": 0.919
+      }
+    },
+    "by_class": {
+      "bicycle": {
+        "gt": 52,
+        "tp": 5,
+        "recall": 0.096,
+        "motp_m": 1.192
+      },
+      "bus": {
+        "gt": 33,
+        "tp": 15,
+        "recall": 0.455,
+        "motp_m": 0.558
+      },
+      "car": {
+        "gt": 1024,
+        "tp": 355,
+        "recall": 0.347,
+        "motp_m": 0.805
+      },
+      "motorcycle": {
+        "gt": 25,
+        "tp": 7,
+        "recall": 0.28,
+        "motp_m": 0.981
+      },
+      "pedestrian": {
+        "gt": 478,
+        "tp": 38,
+        "recall": 0.079,
+        "motp_m": 0.674
+      },
+      "truck": {
+        "gt": 171,
+        "tp": 33,
+        "recall": 0.193,
+        "motp_m": 1.067
+      }
+    }
+  },
+  "per_scene_4m": {
+    "scene-0061": {
+      "dist_threshold_m": 4.0,
+      "frames": 39,
+      "total_gt": 509,
+      "tp": 101,
+      "fp": 84,
+      "fn": 408,
+      "idsw": 6,
+      "frag": 6,
+      "precision": 0.5459,
+      "recall": 0.1984,
+      "f1": 0.2911,
+      "mota": 0.0216,
+      "motp_m": 1.169,
+      "median_pos_err_m": 0.724,
+      "mean_vel_err_mps": 1.029,
+      "by_source": {
+        "fused": {
+          "count": 80,
+          "mean_pos_err_m": 1.002,
+          "median_pos_err_m": 0.68,
+          "mean_vel_err_mps": 0.736
+        },
+        "camera_only": {
+          "count": 9,
+          "mean_pos_err_m": 1.786,
+          "median_pos_err_m": 2.216,
+          "mean_vel_err_mps": 3.658
+        },
+        "coast": {
+          "count": 12,
+          "mean_pos_err_m": 1.819,
+          "median_pos_err_m": 1.59,
+          "mean_vel_err_mps": 1.011
+        }
+      },
+      "by_range": {
+        "0-15m": {
+          "gt": 47,
+          "tp": 27,
+          "recall": 0.574,
+          "motp_m": 0.978
+        },
+        "15-30m": {
+          "gt": 158,
+          "tp": 42,
+          "recall": 0.266,
+          "motp_m": 1.01
+        },
+        "30-45m": {
+          "gt": 147,
+          "tp": 24,
+          "recall": 0.163,
+          "motp_m": 1.781
+        },
+        "45-65m": {
+          "gt": 157,
+          "tp": 8,
+          "recall": 0.051,
+          "motp_m": 0.814
+        }
+      },
+      "by_class": {
+        "bicycle": {
+          "gt": 40,
+          "tp": 0,
+          "recall": 0.0,
+          "motp_m": null
+        },
+        "bus": {
+          "gt": 3,
+          "tp": 0,
+          "recall": 0.0,
+          "motp_m": null
+        },
+        "car": {
+          "gt": 114,
+          "tp": 57,
+          "recall": 0.5,
+          "motp_m": 0.849
+        },
+        "motorcycle": {
+          "gt": 6,
+          "tp": 0,
+          "recall": 0.0,
+          "motp_m": null
+        },
+        "pedestrian": {
+          "gt": 269,
+          "tp": 18,
+          "recall": 0.067,
+          "motp_m": 1.318
+        },
+        "truck": {
+          "gt": 77,
+          "tp": 26,
+          "recall": 0.338,
+          "motp_m": 1.767
+        }
+      }
+    },
+    "scene-0103": {
+      "dist_threshold_m": 4.0,
+      "frames": 40,
+      "total_gt": 639,
+      "tp": 239,
+      "fp": 227,
+      "fn": 400,
+      "idsw": 23,
+      "frag": 26,
+      "precision": 0.5129,
+      "recall": 0.374,
+      "f1": 0.4326,
+      "mota": -0.0172,
+      "motp_m": 1.333,
+      "median_pos_err_m": 0.967,
+      "mean_vel_err_mps": 1.19,
+      "by_source": {
+        "fused": {
+          "count": 190,
+          "mean_pos_err_m": 1.221,
+          "median_pos_err_m": 0.86,
+          "mean_vel_err_mps": 1.076
+        },
+        "camera_only": {
+          "count": 26,
+          "mean_pos_err_m": 1.687,
+          "median_pos_err_m": 1.514,
+          "mean_vel_err_mps": 2.068
+        },
+        "coast": {
+          "count": 23,
+          "mean_pos_err_m": 1.853,
+          "median_pos_err_m": 1.632,
+          "mean_vel_err_mps": 1.138
+        }
+      },
+      "by_range": {
+        "0-15m": {
+          "gt": 29,
+          "tp": 24,
+          "recall": 0.828,
+          "motp_m": 0.944
+        },
+        "15-30m": {
+          "gt": 205,
+          "tp": 91,
+          "recall": 0.444,
+          "motp_m": 1.137
+        },
+        "30-45m": {
+          "gt": 214,
+          "tp": 71,
+          "recall": 0.332,
+          "motp_m": 1.403
+        },
+        "45-65m": {
+          "gt": 191,
+          "tp": 53,
+          "recall": 0.277,
+          "motp_m": 1.751
+        }
+      },
+      "by_class": {
+        "bicycle": {
+          "gt": 12,
+          "tp": 5,
+          "recall": 0.417,
+          "motp_m": 1.192
+        },
+        "car": {
+          "gt": 412,
+          "tp": 178,
+          "recall": 0.432,
+          "motp_m": 1.192
+        },
+        "motorcycle": {
+          "gt": 15,
+          "tp": 7,
+          "recall": 0.467,
+          "motp_m": 0.981
+        },
+        "pedestrian": {
+          "gt": 177,
+          "tp": 33,
+          "recall": 0.186,
+          "motp_m": 1.653
+        },
+        "truck": {
+          "gt": 23,
+          "tp": 16,
+          "recall": 0.696,
+          "motp_m": 2.436
+        }
+      }
+    },
+    "scene-0655": {
+      "dist_threshold_m": 4.0,
+      "frames": 41,
+      "total_gt": 437,
+      "tp": 180,
+      "fp": 112,
+      "fn": 257,
+      "idsw": 20,
+      "frag": 17,
+      "precision": 0.6164,
+      "recall": 0.4119,
+      "f1": 0.4938,
+      "mota": 0.1098,
+      "motp_m": 1.481,
+      "median_pos_err_m": 1.237,
+      "mean_vel_err_mps": 1.78,
+      "by_source": {
+        "camera_only": {
+          "count": 4,
+          "mean_pos_err_m": 2.643,
+          "median_pos_err_m": 2.819,
+          "mean_vel_err_mps": 0.084
+        },
+        "fused": {
+          "count": 145,
+          "mean_pos_err_m": 1.364,
+          "median_pos_err_m": 1.125,
+          "mean_vel_err_mps": 1.707
+        },
+        "coast": {
+          "count": 31,
+          "mean_pos_err_m": 1.876,
+          "median_pos_err_m": 1.739,
+          "mean_vel_err_mps": 2.339
+        }
+      },
+      "by_range": {
+        "0-15m": {
+          "gt": 15,
+          "tp": 9,
+          "recall": 0.6,
+          "motp_m": 1.667
+        },
+        "15-30m": {
+          "gt": 125,
+          "tp": 71,
+          "recall": 0.568,
+          "motp_m": 1.538
+        },
+        "30-45m": {
+          "gt": 165,
+          "tp": 64,
+          "recall": 0.388,
+          "motp_m": 1.602
+        },
+        "45-65m": {
+          "gt": 132,
+          "tp": 36,
+          "recall": 0.273,
+          "motp_m": 1.103
+        }
+      },
+      "by_class": {
+        "bus": {
+          "gt": 26,
+          "tp": 15,
+          "recall": 0.577,
+          "motp_m": 0.558
+        },
+        "car": {
+          "gt": 315,
+          "tp": 137,
+          "recall": 0.435,
+          "motp_m": 1.593
+        },
+        "pedestrian": {
+          "gt": 32,
+          "tp": 9,
+          "recall": 0.281,
+          "motp_m": 1.488
+        },
+        "truck": {
+          "gt": 64,
+          "tp": 19,
+          "recall": 0.297,
+          "motp_m": 1.395
+        }
+      }
+    },
+    "scene-1077": {
+      "dist_threshold_m": 4.0,
+      "frames": 41,
+      "total_gt": 198,
+      "tp": 66,
+      "fp": 26,
+      "fn": 132,
+      "idsw": 4,
+      "frag": 4,
+      "precision": 0.7174,
+      "recall": 0.3333,
+      "f1": 0.4552,
+      "mota": 0.1818,
+      "motp_m": 0.751,
+      "median_pos_err_m": 0.495,
+      "mean_vel_err_mps": 2.205,
+      "by_source": {
+        "fused": {
+          "count": 63,
+          "mean_pos_err_m": 0.695,
+          "median_pos_err_m": 0.488,
+          "mean_vel_err_mps": 2.184
+        },
+        "camera_only": {
+          "count": 1,
+          "mean_pos_err_m": 3.706,
+          "median_pos_err_m": 3.706,
+          "mean_vel_err_mps": 4.823
+        },
+        "coast": {
+          "count": 2,
+          "mean_pos_err_m": 1.049,
+          "median_pos_err_m": 1.049,
+          "mean_vel_err_mps": 1.564
+        }
+      },
+      "by_range": {
+        "0-15m": {
+          "gt": 0,
+          "tp": 0,
+          "recall": 0.0,
+          "motp_m": null
+        },
+        "15-30m": {
+          "gt": 60,
+          "tp": 44,
+          "recall": 0.733,
+          "motp_m": 0.481
+        },
+        "30-45m": {
+          "gt": 52,
+          "tp": 12,
+          "recall": 0.231,
+          "motp_m": 0.951
+        },
+        "45-65m": {
+          "gt": 86,
+          "tp": 10,
+          "recall": 0.116,
+          "motp_m": 1.699
+        }
+      },
+      "by_class": {
+        "bus": {
+          "gt": 4,
+          "tp": 0,
+          "recall": 0.0,
+          "motp_m": null
+        },
+        "car": {
+          "gt": 183,
+          "tp": 66,
+          "recall": 0.361,
+          "motp_m": 0.751
+        },
+        "motorcycle": {
+          "gt": 4,
+          "tp": 0,
+          "recall": 0.0,
+          "motp_m": null
+        },
+        "truck": {
+          "gt": 7,
+          "tp": 0,
+          "recall": 0.0,
+          "motp_m": null
+        }
+      }
+    }
+  },
+  "per_scene_2m": {
+    "scene-0061": {
+      "dist_threshold_m": 2.0,
+      "frames": 39,
+      "total_gt": 509,
+      "tp": 77,
+      "fp": 108,
+      "fn": 432,
+      "idsw": 4,
+      "frag": 5,
+      "precision": 0.4162,
+      "recall": 0.1513,
+      "f1": 0.2219,
+      "mota": -0.0688,
+      "motp_m": 0.688,
+      "median_pos_err_m": 0.619,
+      "mean_vel_err_mps": 0.682,
+      "by_source": {
+        "fused": {
+          "count": 67,
+          "mean_pos_err_m": 0.691,
+          "median_pos_err_m": 0.621,
+          "mean_vel_err_mps": 0.597
+        },
+        "coast": {
+          "count": 6,
+          "mean_pos_err_m": 0.78,
+          "median_pos_err_m": 0.717,
+          "mean_vel_err_mps": 0.592
+        },
+        "camera_only": {
+          "count": 4,
+          "mean_pos_err_m": 0.491,
+          "median_pos_err_m": 0.484,
+          "mean_vel_err_mps": 2.254
+        }
+      },
+      "by_range": {
+        "0-15m": {
+          "gt": 47,
+          "tp": 24,
+          "recall": 0.511,
+          "motp_m": 0.759
+        },
+        "15-30m": {
+          "gt": 158,
+          "tp": 35,
+          "recall": 0.222,
+          "motp_m": 0.595
+        },
+        "30-45m": {
+          "gt": 147,
+          "tp": 10,
+          "recall": 0.068,
+          "motp_m": 0.74
+        },
+        "45-65m": {
+          "gt": 157,
+          "tp": 8,
+          "recall": 0.051,
+          "motp_m": 0.814
+        }
+      },
+      "by_class": {
+        "bicycle": {
+          "gt": 40,
+          "tp": 0,
+          "recall": 0.0,
+          "motp_m": null
+        },
+        "bus": {
+          "gt": 3,
+          "tp": 0,
+          "recall": 0.0,
+          "motp_m": null
+        },
+        "car": {
+          "gt": 114,
+          "tp": 50,
+          "recall": 0.439,
+          "motp_m": 0.603
+        },
+        "motorcycle": {
+          "gt": 6,
+          "tp": 0,
+          "recall": 0.0,
+          "motp_m": null
+        },
+        "pedestrian": {
+          "gt": 269,
+          "tp": 14,
+          "recall": 0.052,
+          "motp_m": 0.738
+        },
+        "truck": {
+          "gt": 77,
+          "tp": 13,
+          "recall": 0.169,
+          "motp_m": 0.958
+        }
+      }
+    },
+    "scene-0103": {
+      "dist_threshold_m": 2.0,
+      "frames": 40,
+      "total_gt": 639,
+      "tp": 186,
+      "fp": 280,
+      "fn": 453,
+      "idsw": 13,
+      "frag": 19,
+      "precision": 0.3991,
+      "recall": 0.2911,
+      "f1": 0.3367,
+      "mota": -0.1674,
+      "motp_m": 0.86,
+      "median_pos_err_m": 0.755,
+      "mean_vel_err_mps": 0.937,
+      "by_source": {
+        "fused": {
+          "count": 155,
+          "mean_pos_err_m": 0.829,
+          "median_pos_err_m": 0.716,
+          "mean_vel_err_mps": 0.787
+        },
+        "camera_only": {
+          "count": 17,
+          "mean_pos_err_m": 1.023,
+          "median_pos_err_m": 0.84,
+          "mean_vel_err_mps": 2.5
+        },
+        "coast": {
+          "count": 14,
+          "mean_pos_err_m": 1.006,
+          "median_pos_err_m": 0.831,
+          "mean_vel_err_mps": 0.693
+        }
+      },
+      "by_range": {
+        "0-15m": {
+          "gt": 29,
+          "tp": 23,
+          "recall": 0.793,
+          "motp_m": 0.841
+        },
+        "15-30m": {
+          "gt": 205,
+          "tp": 73,
+          "recall": 0.356,
+          "motp_m": 0.701
+        },
+        "30-45m": {
+          "gt": 214,
+          "tp": 55,
+          "recall": 0.257,
+          "motp_m": 0.941
+        },
+        "45-65m": {
+          "gt": 191,
+          "tp": 35,
+          "recall": 0.183,
+          "motp_m": 1.078
+        }
+      },
+      "by_class": {
+        "bicycle": {
+          "gt": 12,
+          "tp": 5,
+          "recall": 0.417,
+          "motp_m": 1.192
+        },
+        "car": {
+          "gt": 412,
+          "tp": 151,
+          "recall": 0.367,
+          "motp_m": 0.866
+        },
+        "motorcycle": {
+          "gt": 15,
+          "tp": 7,
+          "recall": 0.467,
+          "motp_m": 0.981
+        },
+        "pedestrian": {
+          "gt": 177,
+          "tp": 19,
+          "recall": 0.107,
+          "motp_m": 0.64
+        },
+        "truck": {
+          "gt": 23,
+          "tp": 4,
+          "recall": 0.174,
+          "motp_m": 1.047
+        }
+      }
+    },
+    "scene-0655": {
+      "dist_threshold_m": 2.0,
+      "frames": 41,
+      "total_gt": 437,
+      "tp": 128,
+      "fp": 164,
+      "fn": 309,
+      "idsw": 10,
+      "frag": 13,
+      "precision": 0.4384,
+      "recall": 0.2929,
+      "f1": 0.3512,
+      "mota": -0.1053,
+      "motp_m": 0.932,
+      "median_pos_err_m": 0.832,
+      "mean_vel_err_mps": 1.354,
+      "by_source": {
+        "camera_only": {
+          "count": 2,
+          "mean_pos_err_m": 1.053,
+          "median_pos_err_m": 1.053,
+          "mean_vel_err_mps": 0.0
+        },
+        "fused": {
+          "count": 110,
+          "mean_pos_err_m": 0.933,
+          "median_pos_err_m": 0.838,
+          "mean_vel_err_mps": 1.432
+        },
+        "coast": {
+          "count": 16,
+          "mean_pos_err_m": 0.904,
+          "median_pos_err_m": 0.755,
+          "mean_vel_err_mps": 0.986
+        }
+      },
+      "by_range": {
+        "0-15m": {
+          "gt": 15,
+          "tp": 7,
+          "recall": 0.467,
+          "motp_m": 1.176
+        },
+        "15-30m": {
+          "gt": 125,
+          "tp": 49,
+          "recall": 0.392,
+          "motp_m": 0.91
+        },
+        "30-45m": {
+          "gt": 165,
+          "tp": 43,
+          "recall": 0.261,
+          "motp_m": 1.034
+        },
+        "45-65m": {
+          "gt": 132,
+          "tp": 29,
+          "recall": 0.22,
+          "motp_m": 0.759
+        }
+      },
+      "by_class": {
+        "bus": {
+          "gt": 26,
+          "tp": 15,
+          "recall": 0.577,
+          "motp_m": 0.558
+        },
+        "car": {
+          "gt": 315,
+          "tp": 92,
+          "recall": 0.292,
+          "motp_m": 0.97
+        },
+        "pedestrian": {
+          "gt": 32,
+          "tp": 5,
+          "recall": 0.156,
+          "motp_m": 0.623
+        },
+        "truck": {
+          "gt": 64,
+          "tp": 16,
+          "recall": 0.25,
+          "motp_m": 1.16
+        }
+      }
+    },
+    "scene-1077": {
+      "dist_threshold_m": 2.0,
+      "frames": 41,
+      "total_gt": 198,
+      "tp": 62,
+      "fp": 30,
+      "fn": 136,
+      "idsw": 3,
+      "frag": 3,
+      "precision": 0.6739,
+      "recall": 0.3131,
+      "f1": 0.4276,
+      "mota": 0.1465,
+      "motp_m": 0.571,
+      "median_pos_err_m": 0.487,
+      "mean_vel_err_mps": 1.942,
+      "by_source": {
+        "fused": {
+          "count": 60,
+          "mean_pos_err_m": 0.555,
+          "median_pos_err_m": 0.467,
+          "mean_vel_err_mps": 1.954
+        },
+        "coast": {
+          "count": 2,
+          "mean_pos_err_m": 1.049,
+          "median_pos_err_m": 1.049,
+          "mean_vel_err_mps": 1.564
+        }
+      },
+      "by_range": {
+        "0-15m": {
+          "gt": 0,
+          "tp": 0,
+          "recall": 0.0,
+          "motp_m": null
+        },
+        "15-30m": {
+          "gt": 60,
+          "tp": 43,
+          "recall": 0.717,
+          "motp_m": 0.411
+        },
+        "30-45m": {
+          "gt": 52,
+          "tp": 12,
+          "recall": 0.231,
+          "motp_m": 0.951
+        },
+        "45-65m": {
+          "gt": 86,
+          "tp": 7,
+          "recall": 0.081,
+          "motp_m": 0.903
+        }
+      },
+      "by_class": {
+        "bus": {
+          "gt": 4,
+          "tp": 0,
+          "recall": 0.0,
+          "motp_m": null
+        },
+        "car": {
+          "gt": 183,
+          "tp": 62,
+          "recall": 0.339,
+          "motp_m": 0.571
+        },
+        "motorcycle": {
+          "gt": 4,
+          "tp": 0,
+          "recall": 0.0,
+          "motp_m": null
+        },
+        "truck": {
+          "gt": 7,
+          "tp": 0,
+          "recall": 0.0,
+          "motp_m": null
+        }
+      }
+    }
+  },
+  "ablation_table": [
+    {
+      "Configuration": "Camera-Only (Pinhole)",
+      "Frames": 161,
+      "GT": 1783,
+      "TP": 567,
+      "FP": 443,
+      "FN": 1216,
+      "IDSW": 107,
+      "Precision": 0.5614,
+      "Recall": 0.318,
+      "F1": 0.406,
+      "MOTA": 0.0095,
+      "MOTP_m": 1.807,
+      "MedErr_m": 1.671,
+      "VelErr_mps": 2.82
+    },
+    {
+      "Configuration": "Radar-Only (DBSCAN)",
+      "Frames": 161,
+      "GT": 1783,
+      "TP": 1116,
+      "FP": 2591,
+      "FN": 667,
+      "IDSW": 123,
+      "Precision": 0.3011,
+      "Recall": 0.6259,
+      "F1": 0.4066,
+      "MOTA": -0.8962,
+      "MOTP_m": 1.65,
+      "MedErr_m": 1.456,
+      "VelErr_mps": 1.587
+    },
+    {
+      "Configuration": "1-Sweep Raw Fusion",
+      "Frames": 161,
+      "GT": 1783,
+      "TP": 496,
+      "FP": 579,
+      "FN": 1287,
+      "IDSW": 98,
+      "Precision": 0.4614,
+      "Recall": 0.2782,
+      "F1": 0.3471,
+      "MOTA": -0.1015,
+      "MOTP_m": 1.894,
+      "MedErr_m": 1.737,
+      "VelErr_mps": 2.918
+    },
+    {
+      "Configuration": "Multi-Sweep (No Offset)",
+      "Frames": 161,
+      "GT": 1783,
+      "TP": 581,
+      "FP": 458,
+      "FN": 1202,
+      "IDSW": 49,
+      "Precision": 0.5592,
+      "Recall": 0.3259,
+      "F1": 0.4118,
+      "MOTA": 0.0415,
+      "MOTP_m": 1.958,
+      "MedErr_m": 2.003,
+      "VelErr_mps": 1.307
+    },
+    {
+      "Configuration": "Proposed Fusion+EKF",
+      "Frames": 161,
+      "GT": 1783,
+      "TP": 586,
+      "FP": 449,
+      "FN": 1197,
+      "IDSW": 53,
+      "Precision": 0.5662,
+      "Recall": 0.3287,
+      "F1": 0.4159,
+      "MOTA": 0.0471,
+      "MOTP_m": 1.284,
+      "MedErr_m": 0.931,
+      "VelErr_mps": 1.458
+    }
+  ],
+  "failure_event_counts": {
+    "sparse_radar_depth_error": 17,
+    "doppler_velocity_error": 20,
+    "missed_visible_object": 117,
+    "fused_bleed_or_bias": 57,
+    "id_switch": 53
+  },
+  "failure_snapshots": [
+    {
+      "kind": "doppler_velocity_error",
+      "file": "failure_doppler_velocity_error.png",
+      "scene": "scene-1077",
+      "frame_idx": 5,
+      "description": "Moving car (GT 14.5 m/s vs est 0.2 m/s, err 14.6 m/s)"
+    },
+    {
+      "kind": "id_switch",
+      "file": "failure_id_switch.png",
+      "scene": "scene-0103",
+      "frame_idx": 30,
+      "description": "GT car (55.0m) switched from Track 58 -> Track 65"
+    },
+    {
+      "kind": "missed_visible_object",
+      "file": "failure_missed_visible_object.png",
+      "scene": "scene-0061",
+      "frame_idx": 1,
+      "description": "Missed visible truck despite 17 GT radar returns (visibility=4)"
+    },
+    {
+      "kind": "fused_bleed_or_bias",
+      "file": "failure_fused_bleed_or_bias.png",
+      "scene": "scene-0103",
+      "frame_idx": 30,
+      "description": "Fused car (Track 65, 3 pts) at 55.0m has 3.97m BEV error (bleed/multipath/bias)"
+    },
+    {
+      "kind": "sparse_radar_depth_error",
+      "file": "failure_sparse_radar_depth_error.png",
+      "scene": "scene-0103",
+      "frame_idx": 8,
+      "description": "0 radar hits on car at 34.1m; monocular pinhole fallback erred by 3.94m"
+    }
+  ]
+}

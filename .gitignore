@@ -1,0 +1,25 @@
+# Dataset (4.17 GB nuScenes v1.0-mini — download via scripts/download_data.py)
+data/
+*.tgz
+*.tar
+*.tar.gz
+
+# Model weights & caches
+*.pt
+*.onnx
+cache/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keep compact outputs (video, metrics, figures) tracked in git, ignore raw frames
+outputs/frames/
