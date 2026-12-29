@@ -1,6 +1,6 @@
 # Radar-Camera Data Fusion for 3D Object Tracking
 
-Custom, geometry-first **Radar + Camera 3D Multi-Object Tracking** pipeline built from scratch on the open-source **nuScenes `v1.0-mini`** dataset (`CAM_FRONT` + `RADAR_FRONT` Continental ARS408).
+Custom, geometry-first **Radar + Camera 3D Multi-Object Tracking** pipeline built from scratch on the open-source **nuScenes `v1.0-mini`** dataset (`CAM_FRONT` + `RADAR_FRONT` ).
 
 > **Note on Scope:** Everything in this repository is strictly scoped to the assignment: open-source dataset ingestion, custom fusion & 3D EKF tracking methodology, quantitative ablations, honest root-cause failure analysis, documentation, and a 3D tracking demo video.
 
