@@ -33,15 +33,41 @@ Evaluated in BEV at **4.0 m** center-distance threshold (plus strict **2.0 m** c
 
 ## Architecture Overview
 
-```text
-CAM_FRONT (1600x900) ──► YOLO11n 2D Detector ──┐
-                                               ├─► Inner-Box Frustum ──► DBSCAN Outlier ──► Bumper-to-Center
-RADAR_FRONT (ARS408) ──► Quality & Ambiguity ──┘    Projection            Rejection          Offset + RMS Noise
-                         Filter + SE(3)                                                            │
-                                                                                                   ▼
-  3D Tracked Objects ◄── Hungarian Assignment ◄── 6D Constant-Velocity EKF (Sequential Bayesian Updates):
-  + BEV Video + Eval     + Mahalanobis Gating      1) 3D Position  2) Camera Bearing  3) Scalar Radial Doppler
+```mermaid
+flowchart LR
+    subgraph Inputs["1. Sensor Inputs"]
+        CAM["Front Camera<br/>(CAM_FRONT)"]
+        RAD["Front Radar<br/>(RADAR_FRONT)"]
+    end
+
+    subgraph PerSensor["2. Detection & Cleaning"]
+        YOLO["YOLO11n<br/>(Finds 2D boxes + class)"]
+        FILT["Filter & Transform<br/>(Drop noise, move to map)"]
+    end
+
+    subgraph Fusion["3. Radar-Camera Fusion"]
+        ASSOC["Match Points to Boxes<br/>(Project radar into 2D box)"]
+        DBSCAN["DBSCAN Clustering<br/>(Remove wall/background noise)"]
+        OFFSET["Center Correction<br/>(Shift bumper hit to center)"]
+    end
+
+    subgraph Track["4. 3D Tracking"]
+        MATCH["Hungarian Matching<br/>(Keep same Track ID)"]
+        EKF["3D EKF Filter<br/>(Smooth position & speed)"]
+    end
+
+    OUT["5. Outputs<br/>3D Boxes + BEV Video<br/>+ Metrics & Charts"]
+
+    CAM --> YOLO --> ASSOC
+    RAD --> FILT --> ASSOC
+    ASSOC --> DBSCAN --> OFFSET --> MATCH --> EKF --> OUT
 ```
+
+### How It Works in 4 Simple Steps
+1. **Camera sees *WHAT* is there:** `YOLO11n` draws 2D boxes around cars, trucks, buses, bikes, and pedestrians.
+2. **Radar measures *HOW FAR & HOW FAST*:** Noisy points are removed, and clean points are placed on one shared world map.
+3. **Fusion combines both:** Radar points are projected onto each 2D box, `DBSCAN` drops background clutter, and bumper hits are shifted to the car's center. *(If a box gets 0 radar points, a camera height formula is used as backup.)*
+4. **3D EKF tracks over time:** Keeps consistent Track IDs using Hungarian matching and smoothly estimates 3D position and speed using position, camera angle, and radar Doppler.
 
 ---
 
