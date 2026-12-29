@@ -8,7 +8,7 @@ Custom, geometry-first **Radar + Camera 3D Multi-Object Tracking** pipeline buil
 
 | Deliverable | Location |
 |---|---|
-| **3D Tracking Video (H.264 MP4)** | [`outputs/tracking_demo.mp4`](outputs/tracking_demo.mp4) (120 frames, 6.60 MB — `scene-0061`, `scene-0103`, `scene-1077`) |
+| **3D Tracking Video ** | [`outputs/tracking_demo.mp4`](outputs/tracking_demo.mp4) (120 frames, 6.60 MB — `scene-0061`, `scene-0103`, `scene-1077`) |
 | **Ablation Table (CSV)** | [`outputs/ablation_results.csv`](outputs/ablation_results.csv) |
 | **Full Metrics JSON** | [`outputs/metrics.json`](outputs/metrics.json) |
 | **Summary Plots** | [`outputs/ablation_comparison.png`](outputs/ablation_comparison.png), [`outputs/error_by_range.png`](outputs/error_by_range.png) |
