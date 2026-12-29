@@ -21,5 +21,6 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Keep compact outputs (video, metrics, figures) tracked in git, ignore raw frames
+# Keep compact outputs (video, metrics, figures) tracked in git, ignore raw frames & failure snapshots
 outputs/frames/
+outputs/failures/
