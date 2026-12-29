@@ -28,9 +28,6 @@ Evaluated in BEV at **4.0 m** center-distance threshold (plus strict **2.0 m** c
 | Multi-Sweep* (No Offset) | 0.559 | 0.326 | 0.412 | +4.2% | 1.96 | 2.00 | **1.31** | **49** |
 | **Proposed Fusion+EKF** | **0.566** | 0.329 | **0.416** | **+4.7%** | **1.28** | **0.93** | 1.46 | 53 |
 
-*At strict **2.0 m** threshold, Proposed Fusion+EKF achieves **MOTP = 0.81 m** (median **0.70 m**), **Vel Err = 1.15 m/s**, and **IDSW = 30**.*
-
-> *\*See [`docs/REPORT.md`](docs/REPORT.md) §2.1 & §5 for the honest note on `nuScenes v1.0-mini` only containing 1 radar sweep per keyframe in the extracted metadata.*
 
 ---
 
@@ -64,15 +61,13 @@ python scripts/run_pipeline.py
 ### Repository Structure
 
 ```text
-├── docs/
-│   └── REPORT.md                  # Full methodology, iteration log, ablations & failure reasoning
 ├── outputs/
 │   ├── tracking_demo.mp4          # Dual-panel Camera 3D + BEV tracking video (H.264)
 │   ├── ablation_comparison.png    # MOTA / F1 / MOTP across 5 configurations
 │   ├── error_by_range.png         # Recall & BEV error vs. range (0–65 m)
 │   ├── ablation_results.csv       # Tabular ablation results
 │   ├── metrics.json               # Full per-scene, per-range, per-class metrics
-│   └── failures/                  # Annotated snapshots of 5 real failure modes
+│ 
 ├── scripts/
 │   ├── download_data.py           # Resumable nuScenes v1.0-mini downloader
 │   └── run_pipeline.py            # End-to-end experiment & video runner
