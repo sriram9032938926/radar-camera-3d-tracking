@@ -34,18 +34,15 @@ Evaluated in BEV at **4.0 m** center-distance threshold (plus strict **2.0 m** c
 ## Architecture Overview
 
 ```mermaid
-graph TD
-    CAM[Front Camera - CAM_FRONT] --> YOLO[YOLO11n 2D Detector]
-    RAD[Front Radar - RADAR_FRONT] --> FILT[Filter Noise and Transform to Map]
-
-    YOLO --> ASSOC[Project Radar Points into 2D Boxes]
+flowchart LR
+    CAM[Camera] --> YOLO[YOLO11n 2D]
+    RAD[Radar] --> FILT[Filter + Map]
+    YOLO --> ASSOC[Match in Box]
     FILT --> ASSOC
-
-    ASSOC --> DBSCAN[DBSCAN - Remove Background Clutter]
-    DBSCAN --> OFFSET[Center Offset - Shift Bumper to Center]
-    OFFSET --> MATCH[Hungarian Matching - Keep Track IDs]
-    MATCH --> EKF[3D EKF - Smooth Position and Speed]
-    EKF --> OUT[Outputs - 3D Video]
+    ASSOC --> DBSCAN[DBSCAN Clean]
+    DBSCAN --> OFF[Center Offset]
+    OFF --> TRK[Hungarian + 3D EKF]
+    TRK --> OUT[3D Video]
 ```
 
 ### How It Works in 4 Simple Steps
