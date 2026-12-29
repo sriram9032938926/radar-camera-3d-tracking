@@ -34,33 +34,18 @@ Evaluated in BEV at **4.0 m** center-distance threshold (plus strict **2.0 m** c
 ## Architecture Overview
 
 ```mermaid
-flowchart LR
-    subgraph Inputs["1. Sensor Inputs"]
-        CAM["Front Camera<br/>(CAM_FRONT)"]
-        RAD["Front Radar<br/>(RADAR_FRONT)"]
-    end
+graph TD
+    CAM[Front Camera - CAM_FRONT] --> YOLO[YOLO11n 2D Detector]
+    RAD[Front Radar - RADAR_FRONT] --> FILT[Filter Noise and Transform to Map]
 
-    subgraph PerSensor["2. Detection & Cleaning"]
-        YOLO["YOLO11n<br/>(Finds 2D boxes + class)"]
-        FILT["Filter & Transform<br/>(Drop noise, move to map)"]
-    end
+    YOLO --> ASSOC[Project Radar Points into 2D Boxes]
+    FILT --> ASSOC
 
-    subgraph Fusion["3. Radar-Camera Fusion"]
-        ASSOC["Match Points to Boxes<br/>(Project radar into 2D box)"]
-        DBSCAN["DBSCAN Clustering<br/>(Remove wall/background noise)"]
-        OFFSET["Center Correction<br/>(Shift bumper hit to center)"]
-    end
-
-    subgraph Track["4. 3D Tracking"]
-        MATCH["Hungarian Matching<br/>(Keep same Track ID)"]
-        EKF["3D EKF Filter<br/>(Smooth position & speed)"]
-    end
-
-    OUT["5. Outputs<br/>3D Boxes + BEV Video<br/>+ Metrics & Charts"]
-
-    CAM --> YOLO --> ASSOC
-    RAD --> FILT --> ASSOC
-    ASSOC --> DBSCAN --> OFFSET --> MATCH --> EKF --> OUT
+    ASSOC --> DBSCAN[DBSCAN - Remove Background Clutter]
+    DBSCAN --> OFFSET[Center Offset - Shift Bumper to Center]
+    OFFSET --> MATCH[Hungarian Matching - Keep Track IDs]
+    MATCH --> EKF[3D EKF - Smooth Position and Speed]
+    EKF --> OUT[Outputs - 3D Video, BEV Map and Metrics]
 ```
 
 ### How It Works in 4 Simple Steps
