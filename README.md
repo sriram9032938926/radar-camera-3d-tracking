@@ -19,7 +19,7 @@ Custom, geometry-first **Radar + Camera 3D Multi-Object Tracking** pipeline buil
 
 ---
 
-## Headline Results (`nuScenes v1.0-mini`, 4 Scenes / 161 Keyframes / 1,783 GT Objects)
+## Headline Results (`nuScenes v1.0-mini`)
 
 Evaluated in BEV at **4.0 m** center-distance threshold (plus strict **2.0 m** check below):
 
