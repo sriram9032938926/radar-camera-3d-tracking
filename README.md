@@ -45,7 +45,7 @@ graph TD
     DBSCAN --> OFFSET[Center Offset - Shift Bumper to Center]
     OFFSET --> MATCH[Hungarian Matching - Keep Track IDs]
     MATCH --> EKF[3D EKF - Smooth Position and Speed]
-    EKF --> OUT[Outputs - 3D Video, BEV Map and Metrics]
+    EKF --> OUT[Outputs - 3D Video]
 ```
 
 ### How It Works in 4 Simple Steps
